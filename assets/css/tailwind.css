@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #fdf8f6;
+}
+
+body {
+  background:
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(242, 107, 131, 0.12),
+      transparent 36%
+    ),
+    radial-gradient(
+      circle at 80% 0%,
+      rgba(121, 199, 167, 0.14),
+      transparent 38%
+    ),
+    var(--bg);
+}

@@ -1,0 +1,6 @@
+export enum STATUS {
+  USER_WIN = "USER_WIN",
+  COMPUTER_WIN = "COMPUTER_WIN",
+  DRAW = "DRAW",
+  IN_PROGRESS = "IN_PROGRESS",
+}
